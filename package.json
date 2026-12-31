@@ -26,6 +26,6 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.2.3",
     "dotenv": "17.4.2",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   }
 }
